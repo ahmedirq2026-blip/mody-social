@@ -1,0 +1,1404 @@
+{
+  "month": "2027-01",
+  "kind": "reel",
+  "timezone": "America/New_York",
+  "postTime": "20:00",
+  "generatedAt": "2026-12-01T06:31:20.208Z",
+  "posts": [
+    {
+      "day": 1,
+      "dueAt": "2027-01-02T01:00:00.000Z",
+      "localLabel": "2027-01-01 20:00 ET",
+      "kind": "reel",
+      "serviceId": "exterior",
+      "comboId": "4b624ce0",
+      "hash": "b1f15949518dda9a",
+      "track": "bombinsound-sports-action-version-3-natural-emotions-576141.mp3",
+      "video": "posts/2027-01-reels/day01.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "100% Hand Washed",
+        "headline": [
+          "Spot-free shine,",
+          "guaranteed."
+        ],
+        "sub": "Every panel touched by hand. Never a harsh automatic tunnel.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#DMVCarWash",
+        "#ScratchFree",
+        "#AutoDetailing",
+        "#CampSprings",
+        "#TempleHillsMD",
+        "#CarDetailing",
+        "#CarWashDay",
+        "#CarCare",
+        "#CleanCar",
+        "#ExteriorDetailing",
+        "#ModyCarWash"
+      ],
+      "captions": {
+        "social": "Spot-free shine, guaranteed.\n\nEvery panel touched by hand. Never a harsh automatic tunnel.\nMody Exterior — Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#DMVCarWash #ScratchFree #AutoDetailing #CampSprings #TempleHillsMD #CarDetailing #CarWashDay #CarCare #CleanCar #ExteriorDetailing #ModyCarWash",
+        "gbp": "Spot-free shine, guaranteed.\n\nEvery panel touched by hand. Never a harsh automatic tunnel.\nMody Exterior: Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 2,
+      "dueAt": "2027-01-03T01:00:00.000Z",
+      "localLabel": "2027-01-02 20:00 ET",
+      "kind": "reel",
+      "serviceId": "combo",
+      "comboId": "82af5abd",
+      "hash": "c9de332467ca692c",
+      "track": "bombinsound-sports-action-version-2-natural-emotions-576140.mp3",
+      "video": "posts/2027-01-reels/day02.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "Eco & Paint-Safe",
+        "headline": [
+          "Full clean.",
+          "Real difference."
+        ],
+        "sub": "Everything in Exterior and Interior, together.",
+        "cta": "Book Online",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#DetailingService",
+        "#ModyCarWash",
+        "#CleanCar",
+        "#CarWash",
+        "#CarDetail",
+        "#CampSprings",
+        "#PrinceGeorgesCounty",
+        "#InsideAndOut",
+        "#CarCare",
+        "#DMVCarWash",
+        "#AutoDetailing"
+      ],
+      "captions": {
+        "social": "Full clean. Real difference.\n\nEverything in Exterior and Interior, together.\nMody Combo — Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\n✅ Eco-friendly, paint-safe, biodegradable\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#DetailingService #ModyCarWash #CleanCar #CarWash #CarDetail #CampSprings #PrinceGeorgesCounty #InsideAndOut #CarCare #DMVCarWash #AutoDetailing",
+        "gbp": "Full clean. Real difference.\n\nEverything in Exterior and Interior, together.\nMody Combo: Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\nEco-friendly, paint-safe, biodegradable.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 3,
+      "dueAt": "2027-01-04T01:00:00.000Z",
+      "localLabel": "2027-01-03 20:00 ET",
+      "kind": "reel",
+      "serviceId": "super",
+      "comboId": "f94691bd",
+      "hash": "ff39c18c1b60c66a",
+      "track": "bombinsound-dubstep-514135.mp3",
+      "video": "posts/2027-01-reels/day03.mp4",
+      "copy": {
+        "eyebrow": "NO TUNNELS. EVER.",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "See you",
+          "tomorrow."
+        ],
+        "sub": "Closed Sundays. Every other day, your car gets the hand-wash treatment.",
+        "cta": "Plan Your Visit",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#CarCare",
+        "#EngineBayDetail",
+        "#AutoDetailing",
+        "#CampSprings",
+        "#PGCounty",
+        "#CarWash",
+        "#PremiumDetailing",
+        "#ShowroomShine",
+        "#ModyCarWash",
+        "#PrinceGeorgesCounty",
+        "#HandCarWash"
+      ],
+      "captions": {
+        "social": "See you tomorrow.\n\nClosed Sundays. Every other day, your car gets the hand-wash treatment.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#CarCare #EngineBayDetail #AutoDetailing #CampSprings #PGCounty #CarWash #PremiumDetailing #ShowroomShine #ModyCarWash #PrinceGeorgesCounty #HandCarWash",
+        "gbp": "See you tomorrow.\n\nClosed Sundays. Every other day, your car gets the hand-wash treatment.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 4,
+      "dueAt": "2027-01-05T01:00:00.000Z",
+      "localLabel": "2027-01-04 20:00 ET",
+      "kind": "reel",
+      "serviceId": "interior",
+      "comboId": "f1a3d61b",
+      "hash": "a5d29119d1c5a5bd",
+      "track": "audioknap-cinematic-epic-action-dubstep-417118.mp3",
+      "video": "posts/2027-01-reels/day04.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "Zero Scratches",
+        "headline": [
+          "Every crumb.",
+          "Every corner."
+        ],
+        "sub": "The seats your family sits in, actually clean.",
+        "cta": "Come See Us",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#HandCarWash",
+        "#PGCounty",
+        "#MarylandCarWash",
+        "#ModyCarWash",
+        "#CleanCar",
+        "#DMVCarWash",
+        "#DeepClean",
+        "#StainRemoval",
+        "#CarCare",
+        "#InteriorDetailing",
+        "#DetailingLife"
+      ],
+      "captions": {
+        "social": "Every crumb. Every corner.\n\nThe seats your family sits in, actually clean.\nMody Interior — Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n✅ 100% hand washed - never an automatic tunnel\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#HandCarWash #PGCounty #MarylandCarWash #ModyCarWash #CleanCar #DMVCarWash #DeepClean #StainRemoval #CarCare #InteriorDetailing #DetailingLife",
+        "gbp": "Every crumb. Every corner.\n\nThe seats your family sits in, actually clean.\nMody Interior: Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n100% hand washed - never an automatic tunnel.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 5,
+      "dueAt": "2027-01-06T01:00:00.000Z",
+      "localLabel": "2027-01-05 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "5e397f6a",
+      "hash": "df7efe00c129ce08",
+      "track": "alexgrohl-energetic-action-sport-500409.mp3",
+      "video": "posts/2027-01-reels/day05.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "See clearly",
+          "again."
+        ],
+        "sub": "Clear glass restored without damaging your rear defroster.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#ClearGlass",
+        "#AutoDetailing",
+        "#WindowTint",
+        "#OxonHill",
+        "#MarylandCarWash",
+        "#CampSprings",
+        "#CarDetailing",
+        "#CarCare",
+        "#DetailingLife",
+        "#TintRemoval",
+        "#ModyCarWash"
+      ],
+      "captions": {
+        "social": "See clearly again.\n\nClear glass restored without damaging your rear defroster.\nWindow Tint Removal — Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#ClearGlass #AutoDetailing #WindowTint #OxonHill #MarylandCarWash #CampSprings #CarDetailing #CarCare #DetailingLife #TintRemoval #ModyCarWash",
+        "gbp": "See clearly again.\n\nClear glass restored without damaging your rear defroster.\nWindow Tint Removal: Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 6,
+      "dueAt": "2027-01-07T01:00:00.000Z",
+      "localLabel": "2027-01-06 20:00 ET",
+      "kind": "reel",
+      "serviceId": "super",
+      "comboId": "259923cf",
+      "hash": "f681610f10bcf9e6",
+      "track": "vaitsez-energetic-energetic-music-574212.mp3",
+      "video": "posts/2027-01-reels/day06.mp4",
+      "copy": {
+        "eyebrow": "NO TUNNELS. EVER.",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "The Super Mody",
+          "difference."
+        ],
+        "sub": "Engine bay cleaning, steam clean, stain and odor removal.",
+        "cta": "Drive In Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#SteamClean",
+        "#DetailingLife",
+        "#OxonHill",
+        "#CleanCar",
+        "#AutoDetailing",
+        "#EngineBayDetail",
+        "#ShowroomShine",
+        "#Suitland",
+        "#CarCare",
+        "#TempleHillsMD",
+        "#ModyCarWash"
+      ],
+      "captions": {
+        "social": "The Super Mody difference.\n\nEngine bay cleaning, steam clean, stain and odor removal.\nSuper Mody — Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n✅ Grit-guard buckets and soft microfiber\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#SteamClean #DetailingLife #OxonHill #CleanCar #AutoDetailing #EngineBayDetail #ShowroomShine #Suitland #CarCare #TempleHillsMD #ModyCarWash",
+        "gbp": "The Super Mody difference.\n\nEngine bay cleaning, steam clean, stain and odor removal.\nSuper Mody: Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\nGrit-guard buckets and soft microfiber.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 7,
+      "dueAt": "2027-01-08T01:00:00.000Z",
+      "localLabel": "2027-01-07 20:00 ET",
+      "kind": "reel",
+      "serviceId": "interior",
+      "comboId": "ff19271e",
+      "hash": "cbc29a303445cf9f",
+      "track": "jonasblakewood-rock-energetic-583373.mp3",
+      "video": "posts/2027-01-reels/day07.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "Eco & Paint-Safe",
+        "headline": [
+          "Stains don’t",
+          "stand a chance."
+        ],
+        "sub": "Steam stain removal for upholstery and spills.",
+        "cta": "Book Your Wash",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#OxonHill",
+        "#TempleHillsMD",
+        "#DetailingLife",
+        "#CarInterior",
+        "#CarCare",
+        "#CarWash",
+        "#CarDetailing",
+        "#Suitland",
+        "#ModyCarWash",
+        "#InteriorDetailing",
+        "#FreshCabin"
+      ],
+      "captions": {
+        "social": "Stains don’t stand a chance.\n\nSteam stain removal for upholstery and spills.\nMody Interior — Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n✅ Ultra-filtered water, zero mineral spots\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#OxonHill #TempleHillsMD #DetailingLife #CarInterior #CarCare #CarWash #CarDetailing #Suitland #ModyCarWash #InteriorDetailing #FreshCabin",
+        "gbp": "Stains don’t stand a chance.\n\nSteam stain removal for upholstery and spills.\nMody Interior: Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\nUltra-filtered water, zero mineral spots.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 8,
+      "dueAt": "2027-01-09T01:00:00.000Z",
+      "localLabel": "2027-01-08 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "9029fa81",
+      "hash": "b698b33b49493636",
+      "track": "bombinsound-sports-action-version-3-natural-emotions-576141.mp3",
+      "video": "posts/2027-01-reels/day08.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "Fix that",
+          "faded film."
+        ],
+        "sub": "All adhesive residue fully cleaned. No haze, no sticky film.",
+        "cta": "Book Your Wash",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#AutoDetailing",
+        "#ClearGlass",
+        "#ModyCarWash",
+        "#MarylandCarWash",
+        "#CarCare",
+        "#AutoGlass",
+        "#HandCarWash",
+        "#DMVCarWash",
+        "#OxonHill",
+        "#CarWash",
+        "#TintRepair"
+      ],
+      "captions": {
+        "social": "Fix that faded film.\n\nAll adhesive residue fully cleaned. No haze, no sticky film.\nWindow Tint Removal — Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\n✅ Ultra-filtered water, zero mineral spots\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#AutoDetailing #ClearGlass #ModyCarWash #MarylandCarWash #CarCare #AutoGlass #HandCarWash #DMVCarWash #OxonHill #CarWash #TintRepair",
+        "gbp": "Fix that faded film.\n\nAll adhesive residue fully cleaned. No haze, no sticky film.\nWindow Tint Removal: Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\nUltra-filtered water, zero mineral spots.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 9,
+      "dueAt": "2027-01-10T01:00:00.000Z",
+      "localLabel": "2027-01-09 20:00 ET",
+      "kind": "reel",
+      "serviceId": "combo",
+      "comboId": "6f4738df",
+      "hash": "a68795b99c0c1d73",
+      "track": "bombinsound-sports-action-version-2-natural-emotions-576140.mp3",
+      "video": "posts/2027-01-reels/day09.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "Mon–Sat 9–5",
+        "headline": [
+          "Your whole car,",
+          "handled."
+        ],
+        "sub": "Add precise rim detailing and tire shine to finish it off.",
+        "cta": "Book Your Wash",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#PrinceGeorgesCounty",
+        "#CarCleaning",
+        "#AutoDetailing",
+        "#DetailingLife",
+        "#CarDetailing",
+        "#DMVCarWash",
+        "#FullDetail",
+        "#InsideAndOut",
+        "#ModyCarWash",
+        "#Suitland",
+        "#CarWash"
+      ],
+      "captions": {
+        "social": "Your whole car, handled.\n\nAdd precise rim detailing and tire shine to finish it off.\nMody Combo — Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\n✅ Eco-friendly, paint-safe, biodegradable\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#PrinceGeorgesCounty #CarCleaning #AutoDetailing #DetailingLife #CarDetailing #DMVCarWash #FullDetail #InsideAndOut #ModyCarWash #Suitland #CarWash",
+        "gbp": "Your whole car, handled.\n\nAdd precise rim detailing and tire shine to finish it off.\nMody Combo: Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\nEco-friendly, paint-safe, biodegradable.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 10,
+      "dueAt": "2027-01-11T01:00:00.000Z",
+      "localLabel": "2027-01-10 20:00 ET",
+      "kind": "reel",
+      "serviceId": "exterior",
+      "comboId": "426e6750",
+      "hash": "95adac4ac46dc955",
+      "track": "jonasblakewood-rock-energetic-583373.mp3",
+      "video": "posts/2027-01-reels/day10.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "Closed Sundays.",
+          "Booked all week."
+        ],
+        "sub": "We rest today so your car shines Monday through Saturday, 9 to 5.",
+        "cta": "Plan Your Visit",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#ScratchFree",
+        "#OxonHill",
+        "#PGCounty",
+        "#CarCare",
+        "#CarWash",
+        "#CarDetailing",
+        "#PaintCare",
+        "#ModyCarWash",
+        "#ExteriorDetailing",
+        "#DetailingLife",
+        "#CampSprings"
+      ],
+      "captions": {
+        "social": "Closed Sundays. Booked all week.\n\nWe rest today so your car shines Monday through Saturday, 9 to 5.\n\n✅ Grit-guard buckets and soft microfiber\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#ScratchFree #OxonHill #PGCounty #CarCare #CarWash #CarDetailing #PaintCare #ModyCarWash #ExteriorDetailing #DetailingLife #CampSprings",
+        "gbp": "Closed Sundays. Booked all week.\n\nWe rest today so your car shines Monday through Saturday, 9 to 5.\n\nGrit-guard buckets and soft microfiber.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 11,
+      "dueAt": "2027-01-12T01:00:00.000Z",
+      "localLabel": "2027-01-11 20:00 ET",
+      "kind": "reel",
+      "serviceId": "super",
+      "comboId": "d7190a7a",
+      "hash": "f3c6c2130f9bc165",
+      "track": "vaitsez-energetic-energetic-music-574212.mp3",
+      "video": "posts/2027-01-reels/day11.mp4",
+      "copy": {
+        "eyebrow": "100% BY HAND",
+        "kicker": "Temple Hills, MD",
+        "chip": "Eco & Paint-Safe",
+        "headline": [
+          "Perfection,",
+          "by hand."
+        ],
+        "sub": "Hydrophobic glass treatment that repels water and keeps vision clear.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#HandCarWash",
+        "#SteamClean",
+        "#TempleHillsMD",
+        "#CeramicLook",
+        "#CleanCar",
+        "#EngineBayDetail",
+        "#OxonHill",
+        "#CarWash",
+        "#ModyCarWash",
+        "#CarCare",
+        "#PrinceGeorgesCounty"
+      ],
+      "captions": {
+        "social": "Perfection, by hand.\n\nHydrophobic glass treatment that repels water and keeps vision clear.\nSuper Mody — Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n✅ 100% hand washed - never an automatic tunnel\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#HandCarWash #SteamClean #TempleHillsMD #CeramicLook #CleanCar #EngineBayDetail #OxonHill #CarWash #ModyCarWash #CarCare #PrinceGeorgesCounty",
+        "gbp": "Perfection, by hand.\n\nHydrophobic glass treatment that repels water and keeps vision clear.\nSuper Mody: Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n100% hand washed - never an automatic tunnel.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 12,
+      "dueAt": "2027-01-13T01:00:00.000Z",
+      "localLabel": "2027-01-12 20:00 ET",
+      "kind": "reel",
+      "serviceId": "exterior",
+      "comboId": "9038dc0",
+      "hash": "96f0b4342d8dcdc3",
+      "track": "alexgrohl-energetic-action-sport-500409.mp3",
+      "video": "posts/2027-01-reels/day12.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "100% Hand Washed",
+        "headline": [
+          "Tunnels scratch.",
+          "Hands don’t."
+        ],
+        "sub": "Wheels, glass and paint — all finished by hand.",
+        "cta": "Book Your Wash",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#AutoDetailing",
+        "#ModyCarWash",
+        "#CarWash",
+        "#ShinyCar",
+        "#MarylandCarWash",
+        "#PaintCare",
+        "#HandCarWash",
+        "#CleanCar",
+        "#PrinceGeorgesCounty",
+        "#ScratchFree",
+        "#TempleHillsMD"
+      ],
+      "captions": {
+        "social": "Tunnels scratch. Hands don’t.\n\nWheels, glass and paint — all finished by hand.\nMody Exterior — Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n✅ 500+ weekly shines\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#AutoDetailing #ModyCarWash #CarWash #ShinyCar #MarylandCarWash #PaintCare #HandCarWash #CleanCar #PrinceGeorgesCounty #ScratchFree #TempleHillsMD",
+        "gbp": "Tunnels scratch. Hands don’t.\n\nWheels, glass and paint — all finished by hand.\nMody Exterior: Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n500+ weekly shines.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 13,
+      "dueAt": "2027-01-14T01:00:00.000Z",
+      "localLabel": "2027-01-13 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "c30bae38",
+      "hash": "c4bff3c1c0cc8ccc",
+      "track": "audioknap-cinematic-epic-action-dubstep-417118.mp3",
+      "video": "posts/2027-01-reels/day13.mp4",
+      "copy": {
+        "eyebrow": "HAND WASHED, ALWAYS",
+        "kicker": "Temple Hills, MD",
+        "chip": "Mon–Sat 9–5",
+        "headline": [
+          "Old film out.",
+          "Clear glass in."
+        ],
+        "sub": "We remove old, bubbled and purple film safely.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#DetailingLife",
+        "#CarDetailing",
+        "#HandCarWash",
+        "#MarylandCarWash",
+        "#AutoDetailing",
+        "#AutoGlass",
+        "#ModyCarWash",
+        "#TintRemoval",
+        "#TempleHillsMD",
+        "#TintRepair",
+        "#DMVCarWash"
+      ],
+      "captions": {
+        "social": "Old film out. Clear glass in.\n\nWe remove old, bubbled and purple film safely.\nWindow Tint Removal — Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\n✅ Grit-guard buckets and soft microfiber\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#DetailingLife #CarDetailing #HandCarWash #MarylandCarWash #AutoDetailing #AutoGlass #ModyCarWash #TintRemoval #TempleHillsMD #TintRepair #DMVCarWash",
+        "gbp": "Old film out. Clear glass in.\n\nWe remove old, bubbled and purple film safely.\nWindow Tint Removal: Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\nGrit-guard buckets and soft microfiber.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 14,
+      "dueAt": "2027-01-15T01:00:00.000Z",
+      "localLabel": "2027-01-14 20:00 ET",
+      "kind": "reel",
+      "serviceId": "combo",
+      "comboId": "d76d41bd",
+      "hash": "8a5e957b943a8b68",
+      "track": "bombinsound-sports-action-version-2-natural-emotions-576140.mp3",
+      "video": "posts/2027-01-reels/day14.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "Mon–Sat 9–5",
+        "headline": [
+          "The full",
+          "Mody treatment."
+        ],
+        "sub": "Everything in Exterior and Interior, together.",
+        "cta": "Book Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#Suitland",
+        "#DetailingLife",
+        "#TempleHillsMD",
+        "#CarWash",
+        "#CarCare",
+        "#ModyCarWash",
+        "#AutoDetailing",
+        "#CarCleaning",
+        "#CarDetail",
+        "#FullDetail",
+        "#CampSprings"
+      ],
+      "captions": {
+        "social": "The full Mody treatment.\n\nEverything in Exterior and Interior, together.\nMody Combo — Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\n✅ Ultra-filtered water, zero mineral spots\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#Suitland #DetailingLife #TempleHillsMD #CarWash #CarCare #ModyCarWash #AutoDetailing #CarCleaning #CarDetail #FullDetail #CampSprings",
+        "gbp": "The full Mody treatment.\n\nEverything in Exterior and Interior, together.\nMody Combo: Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\nUltra-filtered water, zero mineral spots.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 15,
+      "dueAt": "2027-01-16T01:00:00.000Z",
+      "localLabel": "2027-01-15 20:00 ET",
+      "kind": "reel",
+      "serviceId": "interior",
+      "comboId": "7e33296",
+      "hash": "c6d4e531ba836c65",
+      "track": "bombinsound-sports-action-version-3-natural-emotions-576141.mp3",
+      "video": "posts/2027-01-reels/day15.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "Stains don’t",
+          "stand a chance."
+        ],
+        "sub": "The seats your family sits in, actually clean.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#CarWash",
+        "#CarCare",
+        "#DMVCarWash",
+        "#DetailingLife",
+        "#InteriorDetailing",
+        "#CleanCar",
+        "#MarylandCarWash",
+        "#FreshCabin",
+        "#ModyCarWash",
+        "#CampSprings",
+        "#DeepClean"
+      ],
+      "captions": {
+        "social": "Stains don’t stand a chance.\n\nThe seats your family sits in, actually clean.\nMody Interior — Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n✅ Eco-friendly, paint-safe, biodegradable\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#CarWash #CarCare #DMVCarWash #DetailingLife #InteriorDetailing #CleanCar #MarylandCarWash #FreshCabin #ModyCarWash #CampSprings #DeepClean",
+        "gbp": "Stains don’t stand a chance.\n\nThe seats your family sits in, actually clean.\nMody Interior: Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\nEco-friendly, paint-safe, biodegradable.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 16,
+      "dueAt": "2027-01-17T01:00:00.000Z",
+      "localLabel": "2027-01-16 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "ca9b5da",
+      "hash": "97cc6e98a8374647",
+      "track": "bombinsound-stomp-action-music-version-4-exercise-594778.mp3",
+      "video": "posts/2027-01-reels/day16.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "Zero Scratches",
+        "headline": [
+          "No scratches.",
+          "No sticky residue."
+        ],
+        "sub": "Defroster lines protected during removal.",
+        "cta": "Drive In Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#AutoGlass",
+        "#HandCarWash",
+        "#CarWash",
+        "#CarDetailing",
+        "#TintRemoval",
+        "#ModyCarWash",
+        "#PrinceGeorgesCounty",
+        "#MarylandCarWash",
+        "#TintRepair",
+        "#PGCounty",
+        "#DetailingLife"
+      ],
+      "captions": {
+        "social": "No scratches. No sticky residue.\n\nDefroster lines protected during removal.\nWindow Tint Removal — Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\n✅ Ultra-filtered water, zero mineral spots\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#AutoGlass #HandCarWash #CarWash #CarDetailing #TintRemoval #ModyCarWash #PrinceGeorgesCounty #MarylandCarWash #TintRepair #PGCounty #DetailingLife",
+        "gbp": "No scratches. No sticky residue.\n\nDefroster lines protected during removal.\nWindow Tint Removal: Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\nUltra-filtered water, zero mineral spots.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 17,
+      "dueAt": "2027-01-18T01:00:00.000Z",
+      "localLabel": "2027-01-17 20:00 ET",
+      "kind": "reel",
+      "serviceId": "combo",
+      "comboId": "c964d0bb",
+      "hash": "ef28e043b83c3cba",
+      "track": "jonasblakewood-indie-energetic-583363.mp3",
+      "video": "posts/2027-01-reels/day17.mp4",
+      "copy": {
+        "eyebrow": "100% BY HAND",
+        "kicker": "Temple Hills, MD",
+        "chip": "Zero Scratches",
+        "headline": [
+          "Closed Sundays.",
+          "Booked all week."
+        ],
+        "sub": "We rest today so your car shines Monday through Saturday, 9 to 5.",
+        "cta": "Plan Your Visit",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#InsideAndOut",
+        "#MarylandCarWash",
+        "#PGCounty",
+        "#CarDetailing",
+        "#FullDetail",
+        "#CarWash",
+        "#CarDetail",
+        "#ModyCarWash",
+        "#AutoDetailing",
+        "#DMVCarWash",
+        "#CleanCar"
+      ],
+      "captions": {
+        "social": "Closed Sundays. Booked all week.\n\nWe rest today so your car shines Monday through Saturday, 9 to 5.\n\n✅ 100% hand washed - never an automatic tunnel\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#InsideAndOut #MarylandCarWash #PGCounty #CarDetailing #FullDetail #CarWash #CarDetail #ModyCarWash #AutoDetailing #DMVCarWash #CleanCar",
+        "gbp": "Closed Sundays. Booked all week.\n\nWe rest today so your car shines Monday through Saturday, 9 to 5.\n\n100% hand washed - never an automatic tunnel.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 18,
+      "dueAt": "2027-01-19T01:00:00.000Z",
+      "localLabel": "2027-01-18 20:00 ET",
+      "kind": "reel",
+      "serviceId": "interior",
+      "comboId": "d19df4d9",
+      "hash": "def4808b199d9c9a",
+      "track": "jonasblakewood-indie-energetic-583363.mp3",
+      "video": "posts/2027-01-reels/day18.mp4",
+      "copy": {
+        "eyebrow": "100% BY HAND",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "Stains don’t",
+          "stand a chance."
+        ],
+        "sub": "Deep vacuum for cabin and trunk, dashboard polish, carpet wash.",
+        "cta": "Book Your Wash",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#FreshCabin",
+        "#HandCarWash",
+        "#CarWash",
+        "#CarDetailing",
+        "#PGCounty",
+        "#StainRemoval",
+        "#CarCare",
+        "#ModyCarWash",
+        "#TempleHillsMD",
+        "#Suitland",
+        "#InteriorDetailing"
+      ],
+      "captions": {
+        "social": "Stains don’t stand a chance.\n\nDeep vacuum for cabin and trunk, dashboard polish, carpet wash.\nMody Interior — Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n✅ 100% hand washed - never an automatic tunnel\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#FreshCabin #HandCarWash #CarWash #CarDetailing #PGCounty #StainRemoval #CarCare #ModyCarWash #TempleHillsMD #Suitland #InteriorDetailing",
+        "gbp": "Stains don’t stand a chance.\n\nDeep vacuum for cabin and trunk, dashboard polish, carpet wash.\nMody Interior: Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n100% hand washed - never an automatic tunnel.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 19,
+      "dueAt": "2027-01-20T01:00:00.000Z",
+      "localLabel": "2027-01-19 20:00 ET",
+      "kind": "reel",
+      "serviceId": "exterior",
+      "comboId": "6932f3e9",
+      "hash": "f0f1849ebb31097c",
+      "track": "jonasblakewood-rock-energetic-583373.mp3",
+      "video": "posts/2027-01-reels/day19.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "Zero Scratches",
+        "headline": [
+          "Soft mitt.",
+          "Sharp results."
+        ],
+        "sub": "Paint-safe biodegradable cleaners — tough on grime, gentle on your clear coat.",
+        "cta": "Drive In Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#HandCarWash",
+        "#ExteriorDetailing",
+        "#ScratchFree",
+        "#ModyCarWash",
+        "#AutoDetailing",
+        "#OxonHill",
+        "#MarylandCarWash",
+        "#DetailingLife",
+        "#PGCounty",
+        "#PaintCare",
+        "#CarCare"
+      ],
+      "captions": {
+        "social": "Soft mitt. Sharp results.\n\nPaint-safe biodegradable cleaners — tough on grime, gentle on your clear coat.\nMody Exterior — Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#HandCarWash #ExteriorDetailing #ScratchFree #ModyCarWash #AutoDetailing #OxonHill #MarylandCarWash #DetailingLife #PGCounty #PaintCare #CarCare",
+        "gbp": "Soft mitt. Sharp results.\n\nPaint-safe biodegradable cleaners — tough on grime, gentle on your clear coat.\nMody Exterior: Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 20,
+      "dueAt": "2027-01-21T01:00:00.000Z",
+      "localLabel": "2027-01-20 20:00 ET",
+      "kind": "reel",
+      "serviceId": "super",
+      "comboId": "55e13f78",
+      "hash": "9fbfa0c0c14f2a2b",
+      "track": "alexgrohl-energetic-action-sport-500409.mp3",
+      "video": "posts/2027-01-reels/day20.mp4",
+      "copy": {
+        "eyebrow": "100% BY HAND",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "The Super Mody",
+          "difference."
+        ],
+        "sub": "Upholstery perfuming and tire blackening included.",
+        "cta": "Drive In Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#EngineBayDetail",
+        "#Suitland",
+        "#DetailingLife",
+        "#CarCare",
+        "#SteamClean",
+        "#HandCarWash",
+        "#TempleHillsMD",
+        "#DMVCarWash",
+        "#ModyCarWash",
+        "#AutoDetailing",
+        "#CeramicLook"
+      ],
+      "captions": {
+        "social": "The Super Mody difference.\n\nUpholstery perfuming and tire blackening included.\nSuper Mody — Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n✅ 500+ weekly shines\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#EngineBayDetail #Suitland #DetailingLife #CarCare #SteamClean #HandCarWash #TempleHillsMD #DMVCarWash #ModyCarWash #AutoDetailing #CeramicLook",
+        "gbp": "The Super Mody difference.\n\nUpholstery perfuming and tire blackening included.\nSuper Mody: Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n500+ weekly shines.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 21,
+      "dueAt": "2027-01-22T01:00:00.000Z",
+      "localLabel": "2027-01-21 20:00 ET",
+      "kind": "reel",
+      "serviceId": "exterior",
+      "comboId": "c381437c",
+      "hash": "f8c2070af53f2a74",
+      "track": "vaitsez-energetic-energetic-music-574212.mp3",
+      "video": "posts/2027-01-reels/day21.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "Eco & Paint-Safe",
+        "headline": [
+          "Filtered water.",
+          "Flawless finish."
+        ],
+        "sub": "Filtered water means no mineral spots when it dries.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#TempleHillsMD",
+        "#Suitland",
+        "#ExteriorDetailing",
+        "#ShinyCar",
+        "#CleanCar",
+        "#CarDetailing",
+        "#CarCare",
+        "#ModyCarWash",
+        "#PrinceGeorgesCounty",
+        "#CarWash",
+        "#CarWashDay"
+      ],
+      "captions": {
+        "social": "Filtered water. Flawless finish.\n\nFiltered water means no mineral spots when it dries.\nMody Exterior — Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#TempleHillsMD #Suitland #ExteriorDetailing #ShinyCar #CleanCar #CarDetailing #CarCare #ModyCarWash #PrinceGeorgesCounty #CarWash #CarWashDay",
+        "gbp": "Filtered water. Flawless finish.\n\nFiltered water means no mineral spots when it dries.\nMody Exterior: Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 22,
+      "dueAt": "2027-01-23T01:00:00.000Z",
+      "localLabel": "2027-01-22 20:00 ET",
+      "kind": "reel",
+      "serviceId": "interior",
+      "comboId": "5b8219b9",
+      "hash": "edc00e9e44b79bc8",
+      "track": "bombinsound-dubstep-514135.mp3",
+      "video": "posts/2027-01-reels/day22.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "Vacuumed deep.",
+          "Wiped clean."
+        ],
+        "sub": "Deep vacuum for cabin and trunk, dashboard polish, carpet wash.",
+        "cta": "Book Online",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#ModyCarWash",
+        "#CarWash",
+        "#DetailingLife",
+        "#AutoDetailing",
+        "#FreshCabin",
+        "#PGCounty",
+        "#MarylandCarWash",
+        "#DeepClean",
+        "#CarInterior",
+        "#CampSprings",
+        "#HandCarWash"
+      ],
+      "captions": {
+        "social": "Vacuumed deep. Wiped clean.\n\nDeep vacuum for cabin and trunk, dashboard polish, carpet wash.\nMody Interior — Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#ModyCarWash #CarWash #DetailingLife #AutoDetailing #FreshCabin #PGCounty #MarylandCarWash #DeepClean #CarInterior #CampSprings #HandCarWash",
+        "gbp": "Vacuumed deep. Wiped clean.\n\nDeep vacuum for cabin and trunk, dashboard polish, carpet wash.\nMody Interior: Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 23,
+      "dueAt": "2027-01-24T01:00:00.000Z",
+      "localLabel": "2027-01-23 20:00 ET",
+      "kind": "reel",
+      "serviceId": "combo",
+      "comboId": "83c10660",
+      "hash": "e19ac6d169560fb4",
+      "track": "audioknap-cinematic-epic-action-dubstep-417118.mp3",
+      "video": "posts/2027-01-reels/day23.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "The full",
+          "Mody treatment."
+        ],
+        "sub": "Hand wash, hand dry, deep vacuum, dashboard polish — all of it.",
+        "cta": "Drive In Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#PGCounty",
+        "#CarDetail",
+        "#DetailingLife",
+        "#CarCare",
+        "#ModyCarWash",
+        "#DMVCarWash",
+        "#AutoDetailing",
+        "#HandCarWash",
+        "#PrinceGeorgesCounty",
+        "#CarCleaning",
+        "#FullDetail"
+      ],
+      "captions": {
+        "social": "The full Mody treatment.\n\nHand wash, hand dry, deep vacuum, dashboard polish — all of it.\nMody Combo — Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\n✅ Eco-friendly, paint-safe, biodegradable\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#PGCounty #CarDetail #DetailingLife #CarCare #ModyCarWash #DMVCarWash #AutoDetailing #HandCarWash #PrinceGeorgesCounty #CarCleaning #FullDetail",
+        "gbp": "The full Mody treatment.\n\nHand wash, hand dry, deep vacuum, dashboard polish — all of it.\nMody Combo: Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\nEco-friendly, paint-safe, biodegradable.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 24,
+      "dueAt": "2027-01-25T01:00:00.000Z",
+      "localLabel": "2027-01-24 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "1c1cdaf",
+      "hash": "9566f26d834e0da5",
+      "track": "bombinsound-sports-action-version-3-natural-emotions-576141.mp3",
+      "video": "posts/2027-01-reels/day24.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "See you",
+          "tomorrow."
+        ],
+        "sub": "Closed Sundays. Every other day, your car gets the hand-wash treatment.",
+        "cta": "Plan Your Visit",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#HandCarWash",
+        "#DMVCarWash",
+        "#WindowTint",
+        "#ModyCarWash",
+        "#PGCounty",
+        "#CleanCar",
+        "#TintRepair",
+        "#ClearGlass",
+        "#DetailingLife",
+        "#OxonHill",
+        "#CarCare"
+      ],
+      "captions": {
+        "social": "See you tomorrow.\n\nClosed Sundays. Every other day, your car gets the hand-wash treatment.\n\n✅ 100% hand washed - never an automatic tunnel\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#HandCarWash #DMVCarWash #WindowTint #ModyCarWash #PGCounty #CleanCar #TintRepair #ClearGlass #DetailingLife #OxonHill #CarCare",
+        "gbp": "See you tomorrow.\n\nClosed Sundays. Every other day, your car gets the hand-wash treatment.\n\n100% hand washed - never an automatic tunnel.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 25,
+      "dueAt": "2027-01-26T01:00:00.000Z",
+      "localLabel": "2027-01-25 20:00 ET",
+      "kind": "reel",
+      "serviceId": "super",
+      "comboId": "51e4f2bf",
+      "hash": "92927d6d6fc78290",
+      "track": "bombinsound-sports-action-version-2-natural-emotions-576140.mp3",
+      "video": "posts/2027-01-reels/day25.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "The Super Mody",
+          "difference."
+        ],
+        "sub": "Upholstery perfuming and tire blackening included.",
+        "cta": "Book Your Wash",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#Suitland",
+        "#CleanCar",
+        "#ModyCarWash",
+        "#CeramicLook",
+        "#PrinceGeorgesCounty",
+        "#AutoDetailing",
+        "#TempleHillsMD",
+        "#DetailingLife",
+        "#EngineBayDetail",
+        "#HandCarWash",
+        "#PremiumDetailing"
+      ],
+      "captions": {
+        "social": "The Super Mody difference.\n\nUpholstery perfuming and tire blackening included.\nSuper Mody — Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n✅ 500+ weekly shines\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#Suitland #CleanCar #ModyCarWash #CeramicLook #PrinceGeorgesCounty #AutoDetailing #TempleHillsMD #DetailingLife #EngineBayDetail #HandCarWash #PremiumDetailing",
+        "gbp": "The Super Mody difference.\n\nUpholstery perfuming and tire blackening included.\nSuper Mody: Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n500+ weekly shines.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 26,
+      "dueAt": "2027-01-27T01:00:00.000Z",
+      "localLabel": "2027-01-26 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "23128690",
+      "hash": "8fc5573239a9e434",
+      "track": "jonasblakewood-indie-energetic-583363.mp3",
+      "video": "posts/2027-01-reels/day26.mp4",
+      "copy": {
+        "eyebrow": "100% BY HAND",
+        "kicker": "Temple Hills, MD",
+        "chip": "Mon–Sat 9–5",
+        "headline": [
+          "Back to",
+          "factory clear."
+        ],
+        "sub": "We remove old, bubbled and purple film safely.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#TintRemoval",
+        "#DMVCarWash",
+        "#CleanCar",
+        "#CarDetailing",
+        "#ModyCarWash",
+        "#AutoGlass",
+        "#CarCare",
+        "#TempleHillsMD",
+        "#DetailingLife",
+        "#CampSprings",
+        "#WindowTint"
+      ],
+      "captions": {
+        "social": "Back to factory clear.\n\nWe remove old, bubbled and purple film safely.\nWindow Tint Removal — Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\n✅ 100% hand washed - never an automatic tunnel\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#TintRemoval #DMVCarWash #CleanCar #CarDetailing #ModyCarWash #AutoGlass #CarCare #TempleHillsMD #DetailingLife #CampSprings #WindowTint",
+        "gbp": "Back to factory clear.\n\nWe remove old, bubbled and purple film safely.\nWindow Tint Removal: Scratch-free removal with precise tools, all adhesive residue cleaned, glass back to factory clear.\n\n100% hand washed - never an automatic tunnel.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 27,
+      "dueAt": "2027-01-28T01:00:00.000Z",
+      "localLabel": "2027-01-27 20:00 ET",
+      "kind": "reel",
+      "serviceId": "interior",
+      "comboId": "8869c5c4",
+      "hash": "b8614f9dbfb32021",
+      "track": "bombinsound-stomp-action-music-version-4-exercise-594778.mp3",
+      "video": "posts/2027-01-reels/day27.mp4",
+      "copy": {
+        "eyebrow": "NO TUNNELS. EVER.",
+        "kicker": "Temple Hills, MD",
+        "chip": "Ultra-Filtered Water",
+        "headline": [
+          "A cabin that",
+          "smells new."
+        ],
+        "sub": "Steam stain removal for upholstery and spills.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#OxonHill",
+        "#CarCare",
+        "#AutoDetailing",
+        "#DeepClean",
+        "#CleanCar",
+        "#Suitland",
+        "#InteriorDetailing",
+        "#ModyCarWash",
+        "#CarWash",
+        "#CampSprings",
+        "#FreshCabin"
+      ],
+      "captions": {
+        "social": "A cabin that smells new.\n\nSteam stain removal for upholstery and spills.\nMody Interior — Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n✅ 500+ weekly shines\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#OxonHill #CarCare #AutoDetailing #DeepClean #CleanCar #Suitland #InteriorDetailing #ModyCarWash #CarWash #CampSprings #FreshCabin",
+        "gbp": "A cabin that smells new.\n\nSteam stain removal for upholstery and spills.\nMody Interior: Deep vacuum for cabin and trunk, dashboard polish, carpet wash, steam stain removal.\n\n500+ weekly shines.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 28,
+      "dueAt": "2027-01-29T01:00:00.000Z",
+      "localLabel": "2027-01-28 20:00 ET",
+      "kind": "reel",
+      "serviceId": "combo",
+      "comboId": "cb40b3a2",
+      "hash": "ebf8a5a18a1f8570",
+      "track": "vaitsez-energetic-energetic-music-574212.mp3",
+      "video": "posts/2027-01-reels/day28.mp4",
+      "copy": {
+        "eyebrow": "PRINCE GEORGE’S COUNTY",
+        "kicker": "Temple Hills, MD",
+        "chip": "100% Hand Washed",
+        "headline": [
+          "The full",
+          "Mody treatment."
+        ],
+        "sub": "Add precise rim detailing and tire shine to finish it off.",
+        "cta": "Book Online",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#Suitland",
+        "#DetailingService",
+        "#CarWash",
+        "#MarylandCarWash",
+        "#ModyCarWash",
+        "#FullDetail",
+        "#DetailingLife",
+        "#OxonHill",
+        "#InsideAndOut",
+        "#CarCare",
+        "#CarDetailing"
+      ],
+      "captions": {
+        "social": "The full Mody treatment.\n\nAdd precise rim detailing and tire shine to finish it off.\nMody Combo — Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\n✅ Eco-friendly, paint-safe, biodegradable\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#Suitland #DetailingService #CarWash #MarylandCarWash #ModyCarWash #FullDetail #DetailingLife #OxonHill #InsideAndOut #CarCare #CarDetailing",
+        "gbp": "The full Mody treatment.\n\nAdd precise rim detailing and tire shine to finish it off.\nMody Combo: Complete interior and exterior in one visit, plus rim detailing and tire shine.\n\nEco-friendly, paint-safe, biodegradable.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 29,
+      "dueAt": "2027-01-30T01:00:00.000Z",
+      "localLabel": "2027-01-29 20:00 ET",
+      "kind": "reel",
+      "serviceId": "exterior",
+      "comboId": "5c25a1aa",
+      "hash": "d9b326cf66c0307c",
+      "track": "jonasblakewood-rock-energetic-583373.mp3",
+      "video": "posts/2027-01-reels/day29.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "Zero Scratches",
+        "headline": [
+          "Spot-free shine,",
+          "guaranteed."
+        ],
+        "sub": "Paint-safe biodegradable cleaners — tough on grime, gentle on your clear coat.",
+        "cta": "Reserve Your Spot",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "scrim"
+      },
+      "hashtags": [
+        "#MarylandCarWash",
+        "#ModyCarWash",
+        "#PaintCare",
+        "#AutoDetailing",
+        "#DetailingLife",
+        "#TempleHillsMD",
+        "#CarCare",
+        "#ExteriorDetailing",
+        "#ShinyCar",
+        "#PGCounty",
+        "#CleanCar"
+      ],
+      "captions": {
+        "social": "Spot-free shine, guaranteed.\n\nPaint-safe biodegradable cleaners — tough on grime, gentle on your clear coat.\nMody Exterior — Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n✅ 500+ weekly shines\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#MarylandCarWash #ModyCarWash #PaintCare #AutoDetailing #DetailingLife #TempleHillsMD #CarCare #ExteriorDetailing #ShinyCar #PGCounty #CleanCar",
+        "gbp": "Spot-free shine, guaranteed.\n\nPaint-safe biodegradable cleaners — tough on grime, gentle on your clear coat.\nMody Exterior: Safe cleaners, high-pressure rinse, scratch-free hand dry, glass polish, rims in and out.\n\n500+ weekly shines.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 30,
+      "dueAt": "2027-01-31T01:00:00.000Z",
+      "localLabel": "2027-01-30 20:00 ET",
+      "kind": "reel",
+      "serviceId": "super",
+      "comboId": "513fa945",
+      "hash": "b5864878173d9de2",
+      "track": "bombinsound-stomp-action-music-version-4-exercise-594778.mp3",
+      "video": "posts/2027-01-reels/day30.mp4",
+      "copy": {
+        "eyebrow": "TEMPLE HILLS, MD",
+        "kicker": "Temple Hills, MD",
+        "chip": "100% Hand Washed",
+        "headline": [
+          "Treat it like",
+          "it’s new."
+        ],
+        "sub": "Upholstery perfuming and tire blackening included.",
+        "cta": "Drive In Today",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "glass"
+      },
+      "hashtags": [
+        "#CeramicLook",
+        "#ModyCarWash",
+        "#DMVCarWash",
+        "#CleanCar",
+        "#HandCarWash",
+        "#PGCounty",
+        "#SteamClean",
+        "#ShowroomShine",
+        "#CarWash",
+        "#CampSprings",
+        "#AutoDetailing"
+      ],
+      "captions": {
+        "social": "Treat it like it’s new.\n\nUpholstery perfuming and tire blackening included.\nSuper Mody — Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\n✅ Hydrophobic glass treatment\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#CeramicLook #ModyCarWash #DMVCarWash #CleanCar #HandCarWash #PGCounty #SteamClean #ShowroomShine #CarWash #CampSprings #AutoDetailing",
+        "gbp": "Treat it like it’s new.\n\nUpholstery perfuming and tire blackening included.\nSuper Mody: Engine bay cleaning, steam clean, stain and odor removal, hydrophobic glass, upholstery perfume, tire blackening.\n\nHydrophobic glass treatment.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    },
+    {
+      "day": 31,
+      "dueAt": "2027-02-01T01:00:00.000Z",
+      "localLabel": "2027-01-31 20:00 ET",
+      "kind": "reel",
+      "serviceId": "tint",
+      "comboId": "756606b7",
+      "hash": "ffd2809f524e5b10",
+      "track": "jonasblakewood-indie-energetic-583363.mp3",
+      "video": "posts/2027-01-reels/day31.mp4",
+      "copy": {
+        "eyebrow": "ULTRA-FILTERED WATER",
+        "kicker": "Temple Hills, MD",
+        "chip": "500+ Weekly Shines",
+        "headline": [
+          "See you",
+          "tomorrow."
+        ],
+        "sub": "Closed Sundays. Every other day, your car gets the hand-wash treatment.",
+        "cta": "Plan Your Visit",
+        "footer": [
+          "4533 St Barnabas Rd",
+          "Mon–Sat 9–5",
+          "modycarwash.com"
+        ],
+        "layout": "panel"
+      },
+      "hashtags": [
+        "#ModyCarWash",
+        "#MarylandCarWash",
+        "#TintRemoval",
+        "#CarWash",
+        "#CleanCar",
+        "#AutoDetailing",
+        "#PrinceGeorgesCounty",
+        "#CarCare",
+        "#TintRepair",
+        "#ClearGlass",
+        "#DMVCarWash"
+      ],
+      "captions": {
+        "social": "See you tomorrow.\n\nClosed Sundays. Every other day, your car gets the hand-wash treatment.\n\n✅ Eco-friendly, paint-safe, biodegradable\n\n📍 4533 Saint Barnabas Rd, Temple Hills, MD 20748\n🕘 Mon-Sat 9AM-5PM · Closed Sundays\n📞 (240) 960-8365\n🔗 https://modycarwash.com\n\n#ModyCarWash #MarylandCarWash #TintRemoval #CarWash #CleanCar #AutoDetailing #PrinceGeorgesCounty #CarCare #TintRepair #ClearGlass #DMVCarWash",
+        "gbp": "See you tomorrow.\n\nClosed Sundays. Every other day, your car gets the hand-wash treatment.\n\nEco-friendly, paint-safe, biodegradable.\nVisit us at 4533 Saint Barnabas Rd, Temple Hills, MD 20748. Open Mon-Sat 9AM-5PM, closed Sundays.\nServing Temple Hills, Camp Springs, Oxon Hill, Suitland."
+      }
+    }
+  ]
+}
